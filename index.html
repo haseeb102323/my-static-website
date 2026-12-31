@@ -1,18 +1,152 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>My Static Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity | Creative Space</title>
+
     <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
 </head>
+
 <body>
 
-    <h1>Welcome to My Website!</h1>
+    <nav class="navbar">
+        <div class="logo">serenity<span>.</span></div>
 
-    <p>This is my first static website.</p>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+        </div>
 
-    <button onclick="showMessage()">
-        Click Me
-    </button>
+        <a href="#contact" class="nav-button">Let's Talk ↗</a>
+    </nav>
+
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+                <span class="tag">✦ YOUR SPACE TO CREATE</span>
+
+                <h1>
+                    Make room for
+                    <span>beautiful</span>
+                    ideas.
+                </h1>
+
+                <p>
+                    A little corner of the internet dedicated
+                    to creativity, inspiration, and meaningful
+                    digital experiences.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#about" class="primary-btn">
+                        Explore More →
+                    </a>
+
+                    <a href="#services" class="secondary-btn">
+                        Discover
+                    </a>
+                </div>
+
+                <div class="social-proof">
+                    <div class="avatars">
+                        <span>A</span>
+                        <span>S</span>
+                        <span>M</span>
+                    </div>
+                    <p>Creating something beautiful every day.</p>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-card">
+                    <img
+                        src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900"
+                        alt="Beautiful creative workspace"
+                    >
+
+                    <div class="image-caption">
+                        <span>✦</span>
+                        <div>
+                            <strong>Find your inspiration</strong>
+                            <small>Creativity starts here</small>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="floating-card">
+                    ✿ Stay inspired
+                </div>
+            </div>
+
+        </section>
+
+        <section class="about" id="about">
+            <span class="tag">A LITTLE ABOUT US</span>
+
+            <h2>Simple things. <span>Beautiful moments.</span></h2>
+
+            <p>
+                We believe great ideas begin with curiosity.
+                Our goal is to create meaningful experiences
+                through simplicity, creativity, and design.
+            </p>
+        </section>
+
+        <section class="services" id="services">
+
+            <div class="section-heading">
+                <div>
+                    <span class="tag">WHAT WE LOVE</span>
+                    <h2>Explore our world</h2>
+                </div>
+                <p>Ideas worth sharing, experiences worth remembering.</p>
+            </div>
+
+            <div class="cards">
+
+                <div class="service-card">
+                    <div class="card-icon">✧</div>
+                    <h3>Creative Design</h3>
+                    <p>Beautiful visuals that tell meaningful stories.</p>
+                    <a href="#contact">Discover more ↗</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-icon">♡</div>
+                    <h3>Inspiration</h3>
+                    <p>Fresh ideas to make every day more creative.</p>
+                    <a href="#contact">Discover more ↗</a>
+                </div>
+
+                <div class="service-card">
+                    <div class="card-icon">☼</div>
+                    <h3>Digital Ideas</h3>
+                    <p>Turning simple thoughts into digital experiences.</p>
+                    <a href="#contact">Discover more ↗</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <span class="tag">LET'S CONNECT</span>
+            <h2>Have an idea? <span>Let's make it happen.</span></h2>
+            <button onclick="showMessage()">Say Hello ↗</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="logo">serenity<span>.</span></div>
+        <p>Made with ♡ and a little creativity.</p>
+        <p>© 2026 Serenity Studio</p>
+    </footer>
 
     <script src="script.js"></script>
 </body>
