@@ -35,3 +35,23 @@ jobs:
       - name: Deploy Website
         id: deployment
         uses: actions/deploy-pages@v4
+
+        
+      - name: Display Environment Variables
+        env:
+          APP_NAME: ${{ vars.APP_NAME }}
+          APP_ENV: ${{ vars.APP_ENV }}
+          WEBSITE_URL: ${{ vars.API_URL }}
+          DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+        run: |
+          echo "Application: $APP_NAME"
+          echo "Environment: $APP_ENV"
+          echo "Website: $WEBSITE_URL"
+
+          if [ -n "$DEPLOY_TOKEN" ]; then
+            echo "Deployment secret is configured"
+          else
+            echo "Deployment secret is missing"
+            exit 1
+          fi
+
